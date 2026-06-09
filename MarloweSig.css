@@ -1,0 +1,50 @@
+:root{
+  --backd-1: #ededed;
+  --backd-2: #efefef;
+  --backd-3: #ebebeb;
+  --bordd-1: #d7d5d5;
+  --bordd-2: #ccc;
+  --bordd-3: #bbb;
+  --txtd-0: #aaa;
+  --txtd-1: #444;
+  --txtd-2: #555;
+  --txtd-3: #777;
+  --backn-2: #191919;
+  --backn-1: #151515;
+  --backn-3: #101010;
+  --bordn-0: #191919;
+  --bordn-1: #2c2c2c;
+  --bordn-2: #222;
+  --bordn-3: #333;
+  --txtn-1: #ccc;
+  --txtn-2: #aaa;
+  --txtn-3: #888;
+  --g3: #6F628A;
+  
+}
+
+.mar-sig-bx {width: 320px; height: 180px; margin: auto; position: relative; border: 10px solid var(--bordn-1); outline: 1px solid var(--g3); outline-offset: -10px; transition: all ease-in-out 0.7s; overflow: hidden}
+
+.mar-sig-bx img {margin: auto; transition: all ease-in-out 0.7s; transition-delay: 0.9s}
+
+.mar-sig-bx:hover {transition: all ease-in-out 0.7s;}
+
+.mar-sig-bx:hover img {transition: all ease-in-out 0.7s;}
+
+.mar-sig-bc {width: 320px; height: 185px; margin: -185px 0px 0px 270px; background: var(--g3); position: absolute; transition: all ease-in-out 0.7s; transition-delay: 0.8s; filter: brightness(50%)}
+
+.mar-sig-bx:hover .mar-sig-bc {transition: all ease-in-out 0.7s; margin: -185px 0px 0px 0px;transition-delay: 0.8s; background: rgb(00, 0, 0, .5)}
+
+.mar-sig-tit {width: 100px; height: auto; margin: -150px 0px 0px 20px; position: absolute; font-family: contrail one; font-size: 25px; color: transparent; font-weight: thin; text-transform: uppercase; line-height: 100%; transition: all ease-in-out 0.7s; -webkit-text-stroke: 1px var(--g3); opacity: 1; transition-delay: 1.2s}
+
+.mar-sig-bx:hover .mar-sig-tit {transition: all ease-in-out 0.7s; opacity: 0}
+
+.msig-tit {width: 100px; height: auto; margin: -70px 0px 0px 20px; position: absolute; color: #aaa; font-family: serif; font-size: 9px; text-transform: uppercase; font-weight: bold; letter-spacing: 1px; line-height: 150%; transition: all ease-in-out 0.7s; transition-delay: 1.2s; opacity: 1}
+
+.mar-sig-bx:hover .msig-tit {transition: all ease-in-out 0.7s; opacity: 0}
+
+.msig-titd {width: 200px; height: auto; margin: -115px 0px 0px 58px; position: absolute; color: #aaa; text-align: center; font-family: serif; text-transform: uppercase; font-size: 8px; font-weight: bold; letter-spacing: 2px; line-height: 180%; transition: all ease-in-out 0.7s; transition-delay: 0s; opacity: 0}
+
+.msig-titd span {color: var(--g3); font-family: contrail one; font-size: 15px}
+
+.mar-sig-bx:hover .msig-titd {transition: all ease-in-out 0.7s; opacity: 1; transition-delay: 1.4s}
